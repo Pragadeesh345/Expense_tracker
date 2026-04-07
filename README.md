@@ -52,3 +52,7 @@ It allows users to add daily expenses, store them, and view them later. I create
 
 ---
 
+# Conclusion
+
+This project helped me understand how to combine different Python concepts to build a small real-world application.
+
